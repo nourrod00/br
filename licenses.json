@@ -2,10 +2,7 @@
   "test_device_id": {
     "expiryDate": 1893456000000,
     "active": true
-  }
-}
-
-{
+  },
   "9857a717aa210cc7": {
     "expiryDate": 1893456000000,
     "active": true
